@@ -1,0 +1,15 @@
+# Large data files
+data/*.fa
+data/*.fa.gz
+data/*.fasta
+
+# Keep the cached CSV stats
+!data/sequence_stats.csv
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# System
+.DS_Store
